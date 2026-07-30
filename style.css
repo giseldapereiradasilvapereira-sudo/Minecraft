@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fundo-panoramico {
+    width: 100vw;
+    height: 100vh;
+    /* Substitua 'panorama.jpg' pelo caminho da sua imagem panorâmica */
+    background: url('download.jpg') repeat-x;
+    background-size: auto 100%; /* Mantém a altura da imagem cobrindo a tela */
+    
+    /* Aplica a animação: nome, tempo (30s), velocidade constante (linear), para sempre (infinite) */
+    animation: rodarFundo 50s linear infinite;
+}
+
+/* A MÁGICA ACONTECE AQUI */
+@keyframes rodarFundo {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        /* Move a posição X da imagem para a esquerda */
+        background-position: -2000px 0; 
+    }
+}
